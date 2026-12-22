@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "glitchnet",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", ". ./env.sh && exec vite --port 5183 --strictPort"],
+      "port": 5183
+    },
+    {
+      "name": "glitchnet-multiplayer",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", ". ./env.sh && exec node dist-server/index.js"],
+      "port": 8787
+    }
+  ]
+}
